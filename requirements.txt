@@ -1,0 +1,20 @@
+# ML Practical Codes - CE362 Machine Learning (2025-26 ODD)
+# Reference: 2025-26-ODD-CE362-ML-PracticalList.pdf
+
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+scipy
+
+# Deep Learning (Practicals 6, 7, 8, 9)
+tensorflow
+keras
+
+# Word2Vec / embeddings (Practical 9)
+gensim
+
+# Optional: for resume screening case study (Practical 10 Case Study 2)
+# pdfplumber   # PDF text extraction
+# transformers # Agentic AI / LLM-based resume screening

@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Data & model artifacts (large files - not committed)
+*.xlsx
+# Exception: commit the small datasets required for Practicals 1 & 3 to run.
+!dataset.csv
+!diabetes.csv
+*.pkl
+*.h5
+*.hdf5
+*.joblib
+*.npy
+*.npz
+datasets/
+
+# Logs
+*.log
