@@ -1,6 +1,6 @@
 # ML Practical Codes — CE362 Machine Learning (2025-26 ODD)
 
-This repository contains complete, commented Python implementations for **all practicals** of the course
+This repository contains complete, commented implementations for **all practicals** of the course
 **CSUC301 – Machine Learning** at CHARUSAT (CSPIT / DPIATR), along with an explanations file and a syntax &
 library guide.
 
@@ -8,8 +8,7 @@ library guide.
 
 All practicals are based on the course practical list:
 
-> **2025-26-ODD-CE362-ML-PracticalList.pdf**  
-> (Placed in `../practical/` relative to this repo)
+> **2025-26-ODD-CE362-ML-PracticalList.pdf**
 
 ## Repository Structure
 
@@ -20,33 +19,43 @@ ML-Practicals-CE362/
 ├── SYNTAX_AND_LIBRARY_GUIDE.md    # Syntax & library reference guide
 ├── requirements.txt               # Python dependencies
 ├── .gitignore                     # Git ignore rules
+├── dataset.csv                    # Telco Customer Churn (Practical 1)
+├── diabetes.csv                   # Pima Indians Diabetes (Practical 3)
+│
+├── ALL_PRACTICALS_CODES.ipynb     # <-- COMBINED notebook with ALL codes
 │
 ├── practical_1_eda/               # Practical 1 — EDA on Telco Customer Churn
-│   └── practical_1_eda.py
+│   └── practical_1_eda.ipynb
 ├── practical_2_linear_regression/ # Practical 2 — Linear Regression (from scratch + library)
-│   └── practical_2_linear_regression.py
+│   └── practical_2_linear_regression.ipynb
 ├── practical_3_logistic_regression/# Practical 3 — Logistic Regression (Pima Diabetes)
-│   └── practical_3_logistic_regression.py
+│   └── practical_3_logistic_regression.ipynb
 ├── practical_4_classification/    # Practical 4 — KNN, SVM, Decision Tree (+ Random Forest)
-│   └── practical_4_knn_svm_dt.py
+│   └── practical_4_knn_svm_dt.ipynb
 ├── practical_5_clustering/        # Practical 5 — K-Means, DBSCAN (+ Hierarchical self-study)
-│   └── practical_5_kmeans_dbscan.py
+│   └── practical_5_kmeans_dbscan.ipynb
 ├── practical_6_neural_network/    # Practical 6 — Feedforward NN (NumPy from scratch + Keras)
-│   ├── practical_6_nn_scratch.py
-│   └── practical_6_nn_keras.py
+│   ├── practical_6_nn_scratch.ipynb
+│   └── practical_6_nn_keras.ipynb
 ├── practical_7_nn_image_text/     # Practical 7 — NN on Image (MNIST) & Text (20 Newsgroups)
-│   ├── practical_7_nn_mnist.py
-│   └── practical_7_nn_text.py
+│   ├── practical_7_nn_mnist.ipynb
+│   └── practical_7_nn_text.ipynb
 ├── practical_8_cnn/               # Practical 8 — CNN on MNIST vs plain NN
-│   └── practical_8_cnn_mnist.py
+│   └── practical_8_cnn_mnist.ipynb
 ├── practical_9_rnn_lstm/          # Practical 9 — Simple RNN & LSTM on 20 Newsgroups
-│   ├── practical_9_rnn.py
-│   └── practical_9_lstm.py
+│   ├── practical_9_rnn.ipynb
+│   └── practical_9_lstm.ipynb
 ├── practical_10_case_study_1_rl/  # Practical 10 Case Study 1 — RL Warehouse Navigation
-│   └── practical_10_rl_warehouse.py
+│   └── practical_10_rl_warehouse.ipynb
 └── practical_10_case_study_2_resume/ # Practical 10 Case Study 2 — AI Resume Screening
-    └── practical_10_resume_screening.py
+    └── practical_10_resume_screening.ipynb
 ```
+
+## Combined file with all codes
+
+**`ALL_PRACTICALS_CODES.ipynb`** contains the full source code of every practical
+(Practicals 1–10 + both Case Studies) in a single Jupyter Notebook. Each section is
+preceded by a markdown cell naming the practical.
 
 ## How to Run
 
@@ -59,15 +68,14 @@ ML-Practicals-CE362/
    ```bash
    pip install -r requirements.txt
    ```
-3. Run any practical script:
+3. Open any notebook in Jupyter Notebook / JupyterLab / VS Code / Google Colab, or run:
    ```bash
-   python practical_1_eda/practical_1_eda.py
+   jupyter notebook
    ```
 
-> **Note:** Practical 1 uses the local `dataset.csv` (Telco Customer Churn). Practical 3 uses
-> `diabetes.csv` (Pima Indians Diabetes). Place these CSV files in the repo root or update the
-> file paths inside the scripts. Deep-learning practicals (6–9) require internet access to download
-> MNIST / 20 Newsgroups / Word2Vec data unless cached locally.
+> **Note:** Practical 1 uses `dataset.csv` and Practical 3 uses `diabetes.csv` (both included).
+> Deep-learning notebooks (Practicals 6–9) require internet access to download MNIST /
+> 20 Newsgroups / Word2Vec data unless cached locally.
 
 ## Course Outcomes Covered
 
